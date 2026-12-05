@@ -345,7 +345,7 @@ The ideal customers, and the segment the business should aim to grow.
 
 Using customer demographics, services and billing data, a tuned Random Forest model identified about 80% of churners on unseen customers (recall 0.80, ROC-AUC 0.92). The analysis showed that churn is concentrated among **new customers, month-to-month contracts, Fibre Optic users, mid-to-high monthly charges and older customers**, and that competitors, not price alone, are the main reason people leave.
 
-Combining churn probability with a customer value score turned the model into a practical tool: a prioritised list of **125 high-value customers at high risk** that the team can contact first, with a further 997 early-tenure customers who need a better first six months.
+Combining churn probability with a customer value score turned the model into a practical tool: a prioritised list of **121 high-value customers at high risk** that the team can contact first, with a further 1001 early-tenure customers who need a better first six months.
 
 **Limitations and next steps:**
 
